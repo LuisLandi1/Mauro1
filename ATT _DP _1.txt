@@ -1,0 +1,17 @@
+void main() {
+for(int mes = 1; mes <= 12; mes ++) {
+switch(mes) {
+case 9:
+print('$mes - Independência do Brasil');
+ case 5:
+print('$mes - dia do trabalhador');
+ case 4:
+print('$mes - dia de Tiradentes');
+ case 12:
+print('$mes - Natal');
+
+default:
+print('$mes');
+}
+}
+}
